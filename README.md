@@ -67,6 +67,59 @@ My focus is on **AI/ML and data-driven systems**: I work with **LangChain** to b
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2px"/>
 
+## Featured Projects
+
+<table align="center" border="0" width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🥔 [Potato Leaf Disease Detection](https://github.com/Mayankkumardubey/AICTE-INTERNSHIP--POTATO-LEAF-DISEASE-)
+A CNN-based image classification model built during an AICTE internship to detect and classify potato leaf diseases from images, aimed at supporting early crop diagnosis.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/CNN-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔥 [Forest Fire Detection](https://github.com/Mayankkumardubey/AICTE-FOREST-FIRE-DETECTION)
+A machine learning model trained to detect the likelihood of forest fires, applying predictive modeling to a real environmental safety problem.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 [Student Wellness Chatbot](https://github.com/Mayankkumardubey/STUDENT-WELLNESS-CHATBOT)
+An AI-powered chatbot designed to support student mental wellness, combining conversational AI with a practical, human-centered use case.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 [Employee Salary Prediction](https://github.com/Mayankkumardubey/AICTE-EMPLOYEE-SALARY-PREDICTION-USING-ML-ALGORITHMS-)
+Compares multiple ML algorithms to predict employee salaries, with a structured, reproducible codebase and clear setup instructions.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🌐 [Personal Portfolio](https://github.com/Mayankkumardubey/AICTE-PORTFOLIO-)
+A deployable personal portfolio site built to showcase projects and skills, ready to run and host directly from the repo.
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+
+</td>
+</tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2px"/>
+
 ## GitHub Stats
 
 <div align="center">
