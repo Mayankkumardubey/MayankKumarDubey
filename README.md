@@ -2,20 +2,20 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header" width="100%"/>
 
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" width="30"/> <b><font size="6">Hi, I'm Mayank Kumar Dubey</font></b> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Grinning%20Face%20With%20Smiling%20Eyes.png" width="30"/>
+<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" width="45"/> <b><font size="7">Hi, I'm Mayank Kumar Dubey</font></b> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Grinning%20Face.png" width="45"/>
 
-### `CODE.` `BUILD.` `DEPLOY.` `(OR SLEEP.)`
+## `CODE.` `BUILD.` `DEPLOY.` `(OR SLEEP.)`
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer+in+the+making;LangChain+%7C+Data+Science+%7C+Computer+Vision;Full-Stack+Developer;4th+Year+IT+Engineering+Student" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer+in+the+making;LangChain+%7C+Data+Science+%7C+Computer+Vision;Full-Stack+Developer;4th+Year+IT+Engineering+Student" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://github.com/Mayankkumardubey"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://drive.google.com/file/d/1SeOzlwVqDBL6qcTA6bqX37DNgKXoeiaV/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-4CAF50?style=flat-square&logo=googledrive&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/mayank-kumar-dubey-811627358/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:mayankkumardubey19@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Mayankkumardubey"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://drive.google.com/file/d/1SeOzlwVqDBL6qcTA6bqX37DNgKXoeiaV/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/mayank-kumar-dubey-811627358/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:mayankkumardubey19@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
@@ -23,7 +23,7 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2px"/>
 
-## About Me
+# 🧠 About Me
 
 I'm a **4th-year Information Technology engineering student** who believes technology is one of the most powerful tools we have to change the world for the better — and I want to build things that prove it.
 
@@ -39,16 +39,16 @@ My focus is on **AI/ML and data-driven systems**: I work with **LangChain** to b
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2px"/>
 
-## Tech Stack
+# 🛠️ Tech Stack
 
 <table align="center" border="0">
 <tr>
 <td align="center" width="140"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,java,c,mysql" /></td>
+<td><img src="https://skillicons.dev/icons?i=python,java,c,mysql&perline=6" /></td>
 </tr>
 <tr>
 <td align="center"><b>Web Dev</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,js" /></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,js&perline=6" /></td>
 </tr>
 <tr>
 <td align="center"><b>AI / ML</b></td>
@@ -63,13 +63,13 @@ My focus is on **AI/ML and data-driven systems**: I work with **LangChain** to b
 </tr>
 <tr>
 <td align="center"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode" /></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode&perline=6" /></td>
 </tr>
 </table>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2px"/>
 
-## Featured Projects
+# 🚀 Featured Projects
 
 <table align="center" border="0" width="100%">
 <tr>
@@ -122,7 +122,7 @@ A deployable personal portfolio site built to showcase projects and skills, read
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2px"/>
 
-## GitHub Stats
+# 📊 GitHub Stats
 
 <div align="center">
 
@@ -139,7 +139,7 @@ A deployable personal portfolio site built to showcase projects and skills, read
 
 <div align="center">
 
-### Let's build something meaningful together.
+## Let's build something meaningful together.
 
 <a href="https://www.linkedin.com/in/mayank-kumar-dubey-811627358/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mayankkumardubey19@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
