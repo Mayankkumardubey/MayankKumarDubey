@@ -4,7 +4,7 @@
 
 <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" width="45"/> <b><font size="7">Hi, I'm Mayank Kumar Dubey</font></b> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Grinning%20Face.png" width="45"/>
 
-## `CODE.` `BUILD.` `DEPLOY.` `(OR SLEEP.)`
+## `LEARN.` `BUILD.` `SHIP.` `REPEAT.`
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer+in+the+making;LangChain+%7C+Data+Science+%7C+Computer+Vision;Full-Stack+Developer;4th+Year+IT+Engineering+Student" alt="Typing SVG" />
@@ -131,7 +131,7 @@ A deployable personal portfolio site built to showcase projects and skills, read
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mayankkumardubey&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=Mayankkumardubey&theme=tokyonight&hide_border=true" />
 
 </div>
 
