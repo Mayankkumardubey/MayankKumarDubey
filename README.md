@@ -2,7 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header" width="100%"/>
 
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" width="32"/> <b><font size="6">Mayank Kumar Dubey</font></b>
+<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" width="30"/> <b><font size="6">Hi, I'm Mayank Kumar Dubey</font></b> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Smilies/Grinning%20Face%20With%20Smiling%20Eyes.png" width="30"/>
+
+### `CODE.` `BUILD.` `DEPLOY.` `(OR SLEEP.)`
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer+in+the+making;LangChain+%7C+Data+Science+%7C+Computer+Vision;Full-Stack+Developer;4th+Year+IT+Engineering+Student" alt="Typing SVG" />
@@ -74,17 +76,17 @@ My focus is on **AI/ML and data-driven systems**: I work with **LangChain** to b
 <td width="50%" valign="top">
 
 ### 🥔 [Potato Leaf Disease Detection](https://github.com/Mayankkumardubey/AICTE-INTERNSHIP--POTATO-LEAF-DISEASE-)
-A CNN-based image classification model built during an AICTE internship to detect and classify potato leaf diseases from images, aimed at supporting early crop diagnosis.
+Built a custom CNN to classify potato leaf diseases, achieving **95% accuracy** on the PlantVillage dataset (1500+ augmented images, 3 disease categories). Optimized the data pipeline and used batch normalization to speed up training, enabling AI-powered diagnostics for early agricultural intervention.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/CNN-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TensorFlow%2FKeras-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 🔥 [Forest Fire Detection](https://github.com/Mayankkumardubey/AICTE-FOREST-FIRE-DETECTION)
-A machine learning model trained to detect the likelihood of forest fires, applying predictive modeling to a real environmental safety problem.
+### 🔥 [Wildfire Detection System](https://github.com/Mayankkumardubey/AICTE-FOREST-FIRE-DETECTION)
+Developed a wildfire classification model achieving **81.77% accuracy**, trained on environmental sensor and image data. Evaluated across accuracy, precision, recall, and F1-score, with data augmentation and feature engineering applied to handle diverse environmental conditions. Built as part of the AICTE-Shell Green Skills internship.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Data%20Augmentation-4CAF50?style=flat-square"/>
 
 </td>
 </tr>
@@ -92,9 +94,9 @@ A machine learning model trained to detect the likelihood of forest fires, apply
 <td width="50%" valign="top">
 
 ### 💬 [Student Wellness Chatbot](https://github.com/Mayankkumardubey/STUDENT-WELLNESS-CHATBOT)
-An AI-powered chatbot designed to support student mental wellness, combining conversational AI with a practical, human-centered use case.
+Designed and built an AI-powered chatbot to support student mental health, using NLP to understand queries and deliver contextually relevant, personalized guidance. Built with a focus on social impact — making mental health support more accessible in academic environments.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/NLP-1C3C3C?style=flat-square"/> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
 
 </td>
 <td width="50%" valign="top">
